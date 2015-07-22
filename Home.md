@@ -1,5 +1,6 @@
 # Welcome to the CrossLogicSolver wiki!
 
+## [TAKE ME TO THE ALGORITHM NOW](https://github.com/taiyokato/CrossLogicSolver/wiki/Algorithm)
 
 ### Class, Struct, and Enum
 #### Class
